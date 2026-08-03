@@ -4,7 +4,7 @@
   "deployedAt": "2026-08-03",
   "framework": "nextjs-static-export",
   "vercelTeam": "netflyps-projects",
-  "gitRepo": "local-only",
+  "gitRepo": "https://github.com/facelessmagister/ikhwan-library",
   "env": {
     "outputDirectory": "dist",
     "buildCommand": "npm run build",
