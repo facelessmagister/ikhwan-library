@@ -1,0 +1,40 @@
+{
+  "projectId": "prj_ikhwan_library",
+  "publicUrl": "https://ikhwan-library.vercel.app",
+  "deployedAt": "2026-08-03",
+  "framework": "nextjs-static-export",
+  "vercelTeam": "netflyps-projects",
+  "gitRepo": "local-only",
+  "env": {
+    "outputDirectory": "dist",
+    "buildCommand": "npm run build",
+    "framework": "nextjs"
+  },
+  "books": [
+    {
+      "slug": "what-my-belonging-to-islam-means",
+      "title": "What My Belonging to Islam Means",
+      "chapters": 16,
+      "status": "published"
+    }
+  ],
+  "pending": [
+    "gods-soldiers-planning",
+    "gods-soldiers-organization",
+    "our-spiritual-education",
+    "making-of-life",
+    "secret-of-arab-muslim-backwardness",
+    "islam-slandered",
+    "nature-of-despotism",
+    "muslims-before-the-global-challenge",
+    "how-to-call-to-islam",
+    "thus-life-taught-me",
+    "toward-a-new-dawn",
+    "public-freedoms",
+    "in-the-soul-and-society",
+    "our-contemporary-reality",
+    "rulings-of-non-muslims",
+    "papers-from-mb-history-vol1",
+    "concise-tafsir"
+  ]
+}

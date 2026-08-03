@@ -1,0 +1,28 @@
+# Vercel
+.vercel
+
+# Next.js
+.next
+out
+dist
+
+# Node.js
+node_modules
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.log
+coverage/

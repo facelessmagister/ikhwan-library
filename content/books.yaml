@@ -1,0 +1,855 @@
+books:
+  # ============================================================
+  # FATHI YAKAN
+  # ============================================================
+
+  what-my-belonging-to-islam-means:
+    title: What My Belonging to Islam Means
+    arabic_title: ماذا يعني انتمائي للإسلام
+    author: fathi-yakan
+    archive_id: "1076ZPdf"
+    archive_url: "https://archive.org/details/1076ZPdf"
+    source_language: Arabic
+    target_language: English
+    status: translated
+    formats_available:
+      - Image PDF
+      - Text PDF
+    preferred_format: Text PDF
+    pdf_size: 1361233
+    text_pdf_size: 2701112
+    domain: islamic-identity
+    tags:
+      - aqeedah
+      - islamic-identity
+      - belonging
+      - haraki
+    estimated_chapters: 14
+    actual_chapters: 14
+    chapter_titles:
+      - Introduction
+      - Being a Muslim in My Belief
+      - Being a Muslim in My Worship
+      - Being a Muslim in My Character
+      - Being a Muslim in My Family and Home
+      - Overcoming My Ego
+      - Certainty That the Future Belongs to Islam
+      - Part Two Introduction
+      - Living for Islam
+      - Believing in the Obligation to Work for Islam
+      - The Islamic Movement — Its Mission and Characteristics
+      - Understanding the Methods of Islamic Work
+      - Understanding the Dimensions of Belonging to the Islamic Movement
+      - Understanding the Pillars of Islamic Work
+      - Understanding the Conditions of Brotherhood and Membership
+      - The Bond's Litany
+    translated: true
+    translated_by: "Tarbiyyah Translation Team"
+    translated_at: "2026-08-02"
+    ingested: true
+    notes: >
+      Full English translation completed from Arabic OCR (Archive.org).
+      34,515 words. 140 Quranic verse references verified.
+      99 hadith references verified. Source at /root/tarbiyyah/fathi-yakan-intimai/
+    priority: 1
+
+  how-to-call-to-islam:
+    title: How to Call to Islam
+    arabic_title: كيف ندعو إلى الإسلام
+    author: fathi-yakan
+    archive_id: "20210502_20210502_0448"
+    archive_url: "https://archive.org/details/20210502_20210502_0448"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: dawah
+    tags:
+      - dawah
+      - methodology
+      - haraki
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: Discovered on Archive.org. Not yet translated to English.
+    priority: 2
+
+  muslims-before-the-global-challenge:
+    title: Muslims Before the Global Challenge
+    arabic_title: المسلمون أمام التحدي العالمي
+    author: fathi-yakan
+    archive_id: "0604ZPdf"
+    archive_url: "https://archive.org/details/0604ZPdf"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Text PDF
+    preferred_format: Text PDF
+    pdf_size: 2573348
+    domain: civilizational-analysis
+    tags:
+      - civilizational-analysis
+      - global-politics
+      - haraki
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: Discovered on Archive.org. Not yet translated to English.
+    priority: 2
+
+  # ============================================================
+  # SAID HAWWA
+  # ============================================================
+
+  gods-soldiers-planning:
+    title: "God's Soldiers: Planning"
+    arabic_title: جند الله تخطيطا
+    author: said-hawwa
+    archive_id: "AAskZad-1142814"
+    archive_url: "https://archive.org/details/AAskZad-1142814"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: 20586954
+    domain: organisational-doctrine
+    tags:
+      - jund-allah
+      - planning
+      - organisational-doctrine
+      - haraki
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      Core MB organisational doctrine. Scanned images — OCR required.
+      NO English translation exists.
+    priority: 1
+
+  gods-soldiers-organization:
+    title: "God's Soldiers: Organization"
+    arabic_title: جند الله تنظيما
+    author: said-hawwa
+    archive_id: "AAskZad-1142891"
+    archive_url: "https://archive.org/details/AAskZad-1142891"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: 16228695
+    domain: organisational-doctrine
+    tags:
+      - jund-allah
+      - organisation
+      - haraki
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation exists.
+    priority: 1
+
+  our-spiritual-education:
+    title: Our Spiritual Education
+    arabic_title: تربيتنا الروحية
+    author: said-hawwa
+    archive_id: "BBib-Alex-17457"
+    archive_url: "https://archive.org/details/BBib-Alex-17457"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+      - Additional Text PDF
+    preferred_format: Additional Text PDF
+    pdf_size: 9704179
+    text_pdf_size: 13416183
+    domain: tazkiyah
+    tags:
+      - tazkiyah
+      - spiritual-education
+      - self-development
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      Has _text.pdf variant with extracted text layer. NO English translation.
+    priority: 1
+
+  islam:
+    title: Islam
+    arabic_title: الإسلام
+    author: said-hawwa
+    archive_id: "AAskZad-1143232"
+    archive_url: "https://archive.org/details/AAskZad-1143232"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: aqeedah
+    tags:
+      - aqeedah
+      - fundamentals
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation.
+    priority: 2
+
+  the-messenger:
+    title: The Messenger
+    arabic_title: الرسول صلى الله عليه وسلم
+    author: said-hawwa
+    archive_id: "AAskZad-1142965"
+    archive_url: "https://archive.org/details/AAskZad-1142965"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: seerah
+    tags:
+      - seerah
+      - prophetic-biography
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation.
+    priority: 2
+
+  # ============================================================
+  # MUHAMMAD AHMAD AL-RASHID
+  # ============================================================
+
+  making-of-life:
+    title: Making of Life
+    arabic_title: صناعة الحياة
+    author: muhammad-ahmad-al-rashid
+    archive_id: "AAskZad-1130531"
+    archive_url: "https://archive.org/details/AAskZad-1130531"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: 14852271
+    domain: tazkiyah
+    tags:
+      - tazkiyah
+      - life-building
+      - self-development
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      Highly influential MB text on building Islamic life from the ground up.
+      NO English translation exists.
+    priority: 1
+
+  # ============================================================
+  # MUHAMMAD AL-GHAZALI (MODERN)
+  # ============================================================
+
+  secret-of-arab-muslim-backwardness:
+    title: The Secret of Arab-Muslim Backwardness
+    arabic_title: سر تأخر العرب والمسلمين
+    author: muhammad-al-ghazali
+    archive_id: "kutub_004"
+    archive_url: "https://archive.org/details/kutub_004"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+      - Additional Text PDF
+    preferred_format: Additional Text PDF
+    pdf_size: 4067832
+    text_pdf_size: 5856018
+    domain: civilizational-analysis
+    tags:
+      - civilizational-analysis
+      - backwardness
+      - reform
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      Major work on civilizational decline. Has _text.pdf with extracted text.
+      NO English translation exists.
+    priority: 1
+
+  islam-slandered:
+    title: Islam Slandered
+    arabic_title: الإسلام المفترى عليه
+    author: muhammad-al-ghazali
+    archive_id: "kutub_017"
+    archive_url: "https://archive.org/details/kutub_017"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+      - Additional Text PDF
+    preferred_format: Additional Text PDF
+    pdf_size: 5290306
+    text_pdf_size: 6226392
+    domain: apologetics
+    tags:
+      - apologetics
+      - communism
+      - capitalism
+      - slander
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      Response to communist and capitalist critics. Has _text.pdf.
+      NO English translation exists.
+    priority: 1
+
+  concerns-of-a-preacher:
+    title: Concerns of a Preacher
+    arabic_title: هموم داعية
+    author: muhammad-al-ghazali
+    archive_id: "kutub_001"
+    archive_url: "https://archive.org/details/kutub_001"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: dawah
+    tags:
+      - dawah
+      - preacher
+      - haraki
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation.
+    priority: 2
+
+  islam-and-political-despotism:
+    title: Islam and Political Despotism
+    arabic_title: الإسلام والاستبداد السياسي
+    author: muhammad-al-ghazali
+    archive_id: "BBib-Alex-13392"
+    archive_url: "https://archive.org/details/BBib-Alex-13392"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: political-theory
+    tags:
+      - political-theory
+      - despotism
+      - reform
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation.
+    priority: 2
+
+  pillars-of-faith:
+    title: Pillars of Faith Between Reason and Heart
+    arabic_title: ركائز الإيمان بين العقل والقلب
+    author: muhammad-al-ghazali
+    archive_id: "BBib-Alex-14094"
+    archive_url: "https://archive.org/details/BBib-Alex-14094"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: aqeedah
+    tags:
+      - aqeedah
+      - faith
+      - reason
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation.
+    priority: 3
+
+  # ============================================================
+  # MUSTAFA SIBAI
+  # ============================================================
+
+  thus-life-taught-me:
+    title: Thus Life Taught Me
+    arabic_title: هكذا علمتني الحياة
+    author: mustafa-sibai
+    archive_id: "41730"
+    archive_url: "https://archive.org/details/41730"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Compressed archive (verify format)
+    preferred_format: null
+    pdf_size: null
+    domain: memoir
+    tags:
+      - memoir
+      - autobiography
+      - life-lessons
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      Widely read memoir. Item 41730 may use compressed archive format.
+      Alternative copy at alfirdwsiy2018_gmail_7100 (may be .bok).
+      NO English translation exists. Needs format verification before acquisition.
+    priority: 2
+
+  prophetic-biography-lessons:
+    title: The Prophetic Biography — Lessons and Insights
+    arabic_title: السيرة النبوية دروس وعبر
+    author: mustafa-sibai
+    archive_id: "20241117_20241117_0927"
+    archive_url: "https://archive.org/details/20241117_20241117_0927"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: seerah
+    tags:
+      - seerah
+      - prophetic-biography
+      - lessons
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: Partial English translations may exist. Verify before translating.
+    priority: 3
+
+  # ============================================================
+  # ZAINAB AL-GHAZALI
+  # ============================================================
+
+  toward-a-new-dawn:
+    title: Toward a New Dawn
+    arabic_title: نحو بعث جديد
+    author: zainab-al-ghazali
+    archive_id: "AAskZad-0185822"
+    archive_url: "https://archive.org/details/AAskZad-0185822"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: 12204532
+    domain: tazkiyah
+    tags:
+      - tazkiyah
+      - spiritual-renewal
+      - womens-perspective
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      MB women's perspective. NO English translation exists.
+    priority: 2
+
+  to-my-daughter:
+    title: To My Daughter
+    arabic_title: إلى ابنتي
+    author: zainab-al-ghazali
+    archive_id: "AAskZad-0185814"
+    archive_url: "https://archive.org/details/AAskZad-0185814"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: family
+    tags:
+      - family
+      - parenting
+      - womens-perspective
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation.
+    priority: 3
+
+  problems-of-youth:
+    title: Problems of Youth and Young Women
+    arabic_title: مشكلات الشباب والفتيات في مرحلة المراهقة
+    author: zainab-al-ghazali
+    archive_id: "AAskZad-0185818"
+    archive_url: "https://archive.org/details/AAskZad-0185818"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: youth
+    tags:
+      - youth
+      - adolescence
+      - womens-perspective
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation.
+    priority: 3
+
+  # ============================================================
+  # MUHAMMAD QUTB
+  # ============================================================
+
+  are-we-muslims:
+    title: Are We Muslims?
+    arabic_title: هل نحن مسلمون
+    author: muhammad-qutb
+    archive_id: "BBib-Alex-13195"
+    archive_url: "https://archive.org/details/BBib-Alex-13195"
+    source_language: Arabic
+    target_language: English
+    status: partial
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: self-examination
+    tags:
+      - self-examination
+      - identity
+      - jahiliyyah
+    estimated_chapters: null
+    translated: true
+    translated_notes: "English translation 'Are We Muslims?' exists. Verify completeness."
+    ingested: false
+    notes: English translation exists; may need re-translation or re-formatting for web.
+    priority: 3
+
+  in-the-soul-and-society:
+    title: In the Soul and Society
+    arabic_title: في النفس والمجتمع
+    author: muhammad-qutb
+    archive_id: "fi-nafswlmogtamae_20260520_1951"
+    archive_url: "https://archive.org/details/fi-nafswlmogtamae_20260520_1951"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: psychology
+    tags:
+      - psychology
+      - society
+      - self-examination
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation exists.
+    priority: 2
+
+  our-contemporary-reality:
+    title: Our Contemporary Reality
+    arabic_title: واقعنا المعاصر
+    author: muhammad-qutb
+    archive_id: "hamlaenglish_gmail_20180319_1708"
+    archive_url: "https://archive.org/details/hamlaenglish_gmail_20180319_1708"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: civilizational-analysis
+    tags:
+      - civilizational-analysis
+      - modernity
+      - jahiliyyah
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation exists.
+    priority: 2
+
+  # ============================================================
+  # HASSAN AL-BANNA
+  # ============================================================
+
+  memoirs-of-the-call:
+    title: Memoirs of the Call and the Caller
+    arabic_title: مذكرات الدعوة والداعية
+    author: hassan-al-banna
+    archive_id: "AAlexandrina-281392"
+    archive_url: "https://archive.org/details/AAlexandrina-281392"
+    source_language: Arabic
+    target_language: English
+    status: partial
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: memoir
+    tags:
+      - memoir
+      - history
+      - founding
+    estimated_chapters: null
+    translated: true
+    translated_notes: "Partial English translations exist. Verify completeness."
+    ingested: false
+    notes: Some English translations exist. May need a definitive web version.
+    priority: 2
+
+  collected-messages:
+    title: Collected Messages of the Imam
+    arabic_title: مجموعة رسائل الإمام الشهيد حسن البنا
+    author: hassan-al-banna
+    archive_id: "AAlexandrina-194583"
+    archive_url: "https://archive.org/details/AAlexandrina-194583"
+    source_language: Arabic
+    target_language: English
+    status: partial
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: founding-doctrine
+    tags:
+      - founding-doctrine
+      - messages
+      - principles
+    estimated_chapters: null
+    translated: true
+    translated_notes: "English translation 'The Messages of Hassan Al-Banna' exists."
+    ingested: false
+    notes: English translation exists. May need re-formatting for web.
+    priority: 3
+
+  # ============================================================
+  # RASHID AL-GHANNUCHI
+  # ============================================================
+
+  democracy-and-human-rights:
+    title: Democracy and Human Rights in Islam
+    arabic_title: الديمقراطية وحقوق الإنسان في الإسلام
+    author: rashid-al-ghannouchi
+    archive_id: "ghanooshi"
+    archive_url: "https://archive.org/details/ghanooshi"
+    source_language: Arabic
+    target_language: English
+    status: partial
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: political-theory
+    tags:
+      - political-theory
+      - democracy
+      - human-rights
+    estimated_chapters: null
+    translated: true
+    translated_notes: "Some English translations exist. Verify completeness."
+    ingested: false
+    notes: Some English translations exist. Verify before re-translating.
+    priority: 3
+
+  public-freedoms:
+    title: Public Freedoms in the Islamic State
+    arabic_title: الحريات العامة في الدولة الإسلامية
+    author: rashid-al-ghannouchi
+    archive_id: "elshandawily7911"
+    archive_url: "https://archive.org/details/elshandawily7911"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: political-theory
+    tags:
+      - political-theory
+      - freedoms
+      - civil-rights
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation exists.
+    priority: 2
+
+  # ============================================================
+  # KAWAKIBI
+  # ============================================================
+
+  nature-of-despotism:
+    title: The Nature of Despotism and the Destruction of Enslavement
+    arabic_title: طبائع الاستبداد ومصارع الاستعباد
+    author: kawakibi
+    archive_id: "Istibdad_201906"
+    archive_url: "https://archive.org/details/Istibdad_201906"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Text PDF
+    preferred_format: Text PDF
+    pdf_size: 17749599
+    domain: political-theory
+    tags:
+      - political-theory
+      - despotism
+      - freedom
+      - precursor
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      French translation exists ("Les caractères de la despotisme").
+      Arabic PDF has selectable text. NO English translation exists.
+      Can use French as intermediary.
+    priority: 1
+
+  umm-al-qura:
+    title: Umm al-Qura (Mother of Cities)
+    arabic_title: أم القرى
+    author: kawakibi
+    archive_id: "AAlexandrina-427220"
+    archive_url: "https://archive.org/details/AAlexandrina-427220"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: political-theory
+    tags:
+      - political-theory
+      - utopia
+      - pan-arabism
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      French translation "La Mère des cités" exists.
+      Can use French as intermediary. NO English translation exists.
+    priority: 2
+
+  # ============================================================
+  # WAHBAH AL-ZUHAYLI
+  # ============================================================
+
+  concise-tafsir:
+    title: The Concise Tafsir (al-Tafsir al-Wajiz)
+    arabic_title: التفسير الوجيز
+    author: wahbah-al-zuhayli
+    archive_id: "a2375n"
+    archive_url: "https://archive.org/details/a2375n"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image PDF
+    preferred_format: Image PDF
+    pdf_size: null
+    domain: tafsir
+    tags:
+      - tafsir
+      - quran
+      - exegesis
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation exists. Multi-volume tafsir work.
+    priority: 3
+
+  # ============================================================
+  # ABD AL-KARIM ZAIDAN
+  # ============================================================
+
+  rulings-of-non-muslims:
+    title: Rulings on Non-Muslims and Musta'mins in the Abode of Islam
+    arabic_title: أحكام الذميين والمستأمنين في دار الإسلام
+    author: abd-al-karim-zaidan
+    archive_id: "BBib-Alex-08352"
+    archive_url: "https://archive.org/details/BBib-Alex-08352"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+    preferred_format: Image Container PDF
+    pdf_size: null
+    domain: fiqh
+    tags:
+      - fiqh
+      - minorities
+      - dhimmi
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: NO English translation exists.
+    priority: 3
+
+  # ============================================================
+  # JUMUAH AMIN
+  # ============================================================
+
+  papers-from-mb-history-vol1:
+    title: "Papers from the History of the Muslim Brothers, Vol. 1: Conditions of Founding"
+    arabic_title: أوراق من تاريخ الإخوان المسلمين ظروف النشأة وشخصية الإمام المؤسس
+    author: jumuah-amin
+    archive_id: "abuarialkurdy_gmail_01_201707"
+    archive_url: "https://archive.org/details/abuarialkurdy_gmail_01_201707"
+    source_language: Arabic
+    target_language: English
+    status: discovered
+    formats_available:
+      - Image Container PDF
+      - Additional Text PDF
+    preferred_format: Additional Text PDF
+    pdf_size: 4442443
+    text_pdf_size: 16774350
+    domain: history
+    tags:
+      - history
+      - founding
+      - primary-source
+    estimated_chapters: null
+    translated: false
+    ingested: false
+    notes: >
+      Primary MB history source. Has _text.pdf with extracted text.
+      NO English translation exists.
+    priority: 2

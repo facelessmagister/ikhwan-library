@@ -1,0 +1,39 @@
+{
+  "title": "What My Belonging to Islam Means",
+  "arabic_title": "ماذا يعني انتمائي للإسلام",
+  "author": "Fathi Yakan",
+  "author_slug": "fathi-yakan",
+  "translator": "Tarbiyyah Translation Team",
+  "source_language": "Arabic",
+  "first_published": "1977",
+  "publisher": "Mu'assasat al-Risalah, Beirut",
+  "description": "A foundational text on Islamic identity, divided into two parts: the attributes that must be present in every Muslim so that his belonging to Islam may be sound and real, and the obligation of working for Islam and belonging to the Islamic movement.",
+  "tags": ["islamic-identity", "aqeedah", "belonging", "haraki", "dawah"],
+  "chapter_count": 16,
+  "word_count": 34515,
+  "verified": {
+    "quranic_references": 140,
+    "hadith_references": 99,
+    "verification_date": "2026-08-02",
+    "verification_report": "/root/tarbiyyah/fathi-yakan-intimai/translation/verification-report.md"
+  },
+  "source_pdf": "https://archive.org/details/20250115_20250115_1221",
+  "chapters": [
+    { "num": 1, "title": "Introduction", "slug": "00-introduction" },
+    { "num": 2, "title": "Being a Muslim in My Belief", "slug": "01-being-muslim-in-belief" },
+    { "num": 3, "title": "Being a Muslim in My Worship", "slug": "02-being-muslim-in-worship" },
+    { "num": 4, "title": "Being a Muslim in My Character", "slug": "03-being-muslim-in-character" },
+    { "num": 5, "title": "Being a Muslim in My Family and Home", "slug": "04-being-muslim-in-family" },
+    { "num": 6, "title": "Overcoming My Ego", "slug": "05-overcoming-the-ego" },
+    { "num": 7, "title": "Certainty That the Future Belongs to Islam", "slug": "06-certainty-future-islam" },
+    { "num": 8, "title": "Part Two: Introduction", "slug": "06b-part2-intro" },
+    { "num": 9, "title": "Living for Islam", "slug": "07-living-for-islam" },
+    { "num": 10, "title": "Believing in the Obligation to Work for Islam", "slug": "08-obligation-to-work" },
+    { "num": 11, "title": "The Islamic Movement — Its Mission and Characteristics", "slug": "09-islamic-movement" },
+    { "num": 12, "title": "Understanding the Methods of Islamic Work", "slug": "10-methods-islamic-work" },
+    { "num": 13, "title": "Understanding the Dimensions of Belonging to the Islamic Movement", "slug": "11-dimensions-of-belonging" },
+    { "num": 14, "title": "Understanding the Pillars of Islamic Work", "slug": "12-pillars-islamic-work" },
+    { "num": 15, "title": "Understanding the Conditions of Brotherhood and Membership", "slug": "13-conditions-brotherhood" },
+    { "num": 16, "title": "The Bond's Litany", "slug": "14-the-bonds-litany" }
+  ]
+}

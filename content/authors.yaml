@@ -1,0 +1,186 @@
+authors:
+  fathi-yakan:
+    name: Fathi Yakan
+    native_name: فتحي يكن
+    birth_year: 1933
+    death_year: 2009
+    nationality: Lebanese
+    role: Pioneer of the Islamic Action Front; parliamentarian (1992)
+    movement: Muslim Brotherhood (Lebanon)
+    bio: >
+      Among the pioneers of the Islamic movement in the 1950s. Regarded as the grandfather
+      and leading ideologue of the Islamic Group (Al-Jemaah Islamiyah) in Lebanon. Founded
+      Jinan University (Lebanon). Authored more than 35 books, some translated into multiple languages.
+    photo_url: ""
+    priority: 1
+
+  said-hawwa:
+    name: Said Hawwa
+    native_name: سعيد حوى
+    birth_year: 1925
+    death_year: 1989
+    nationality: Syrian
+    role: Spiritual educator; author of the Jund Allah series
+    movement: Muslim Brotherhood (Syria)
+    bio: >
+      Syrian Islamic revivalist and Muslim Brotherhood thinker. Best known for the multi-volume
+      Jund Allah (God's Soldiers) series, which forms the organisational and spiritual doctrine
+      of the movement. Also wrote on worship, spiritual education, and the Messenger.
+    photo_url: ""
+    priority: 1
+
+  mustafa-sibai:
+    name: Mustafa Sibai
+    native_name: مصطفى السباعي
+    birth_year: 1915
+    death_year: 1964
+    nationality: Syrian
+    role: Founder of the Syrian Muslim Brotherhood
+    movement: Muslim Brotherhood (Syria)
+    bio: >
+      Founder of the Syrian Muslim Brotherhood and a prominent Islamic revivalist scholar.
+      Author of "The Islamic Socialism" and "The Prophetic Biography: Lessons and Insights."
+      Served as dean of the Faculty of Sharia at Damascus University.
+    photo_url: ""
+    priority: 1
+
+  muhammad-al-ghazali:
+    name: Muhammad al-Ghazali
+    native_name: محمد الغزالي
+    birth_year: 1917
+    death_year: 1996
+    nationality: Egyptian
+    role: Revivalist preacher and civilizational critic
+    movement: Muslim Brotherhood (Egypt)
+    bio: >
+      Egyptian Islamic scholar and revivalist preacher associated with the Muslim Brotherhood.
+      One of the most influential Islamic thinkers of the 20th century. Author of over 50 books
+      on Islam, politics, spirituality, and civilizational critique. His work "Islam and Political Despotism"
+      and "The Secret of Arab-Muslim Backwardness" are landmark texts.
+    photo_url: ""
+    priority: 1
+
+  zainab-al-ghazali:
+    name: Zainab al-Ghazali
+    native_name: زينب الغزالي
+    birth_year: 1917
+    death_year: 2005
+    nationality: Egyptian
+    role: Women's leader of the Egyptian Muslim Brotherhood
+    movement: Muslim Brotherhood (Egypt)
+    bio: >
+      Egyptian Islamic activist and founding member of the Muslim Brotherhood's women's wing.
+      Spent years in prison under Nasser. Author of "Days from My Life" (memoir) and "Toward a New Dawn."
+    photo_url: ""
+    priority: 2
+
+  muhammad-ahmad-al-rashid:
+    name: Muhammad Ahmad al-Rashid
+    native_name: محمد أحمد الراشد
+    nationality: Iraqi
+    role: Author and Islamic thinker
+    movement: Muslim Brotherhood (Iraq)
+    bio: >
+      Iraqi Islamic thinker and author of the influential book "Making of Life" (صناعة الحياة),
+      a foundational text on building an Islamic life from the ground up.
+    photo_url: ""
+    priority: 1
+
+  muhammad-qutb:
+    name: Muhammad Qutb
+    native_name: محمد قطب
+    birth_year: 1919
+    death_year: 2014
+    nationality: Egyptian
+    role: Thinker; brother of Sayyid Qutb
+    movement: Muslim Brotherhood (Egypt)
+    bio: >
+      Egyptian Islamic scholar, younger brother of Sayyid Qutb. Prolific author on Islamic thought,
+      history, and civilizational critique. His "Islam: The Misunderstood Religion" and "Are We Muslims?"
+      have English translations. Many works remain untranslated.
+    photo_url: ""
+    priority: 2
+
+  hassan-al-banna:
+    name: Hassan al-Banna
+    native_name: حسن البنا
+    birth_year: 1906
+    death_year: 1949
+    nationality: Egyptian
+    role: Founder of the Muslim Brotherhood
+    movement: Muslim Brotherhood (Egypt)
+    bio: >
+      Founder of the Muslim Brotherhood (1928), one of the most influential Islamic organisations
+      of the 20th century. His "Messages" (Rasail) and "Memoirs of the Call and the Caller" are
+      foundational texts. Some English translations exist; others remain untranslated.
+    photo_url: ""
+    priority: 2
+
+  rashid-al-ghannouchi:
+    name: Rashid al-Ghannouchi
+    native_name: راشد الغنوشي
+    birth_year: 1941
+    nationality: Tunisian
+    role: Founder of Ennahda movement
+    movement: Muslim Brotherhood-inspired (Tunisia)
+    bio: >
+      Tunisian politician and thinker, founder of the Ennahda movement. Author of works on
+      democracy, human rights, and public freedoms in Islam. Several academic works have
+      English translations; main books largely untranslated.
+    photo_url: ""
+    priority: 2
+
+  kawakibi:
+    name: Abd al-Rahman al-Kawakibi
+    native_name: عبد الرحمن الكواكبي
+    birth_year: 1849
+    death_year: 1902
+    nationality: Syrian
+    role: Political thinker; precursor to the Islamic revival
+    movement: Independent / Pan-Arab
+    bio: >
+      Syrian political thinker and journalist, considered a precursor to modern Islamic revivalism.
+      Author of "The Nature of Despotism and the Destruction of Enslavement" and "Umm al-Qura"
+      (Mother of Cities). French translations exist; English translations do not.
+    photo_url: ""
+    priority: 2
+
+  wahbah-al-zuhayli:
+    name: Wahbah al-Zuhayli
+    native_name: وهبة الزحيلي
+    birth_year: 1932
+    death_year: 2015
+    nationality: Syrian
+    role: Scholar of fiqh and tafsir
+    movement: Independent
+    bio: >
+      Syrian Islamic scholar, professor of fiqh and usul al-fiqh at Damascus University. Author
+      of the monumental "Islamic Fiqh and Its Evidence" (multi-volume) and "The Wajiz Tafsir."
+      Some works translated to English; major tafsir and fiqh works remain untranslated.
+    photo_url: ""
+    priority: 3
+
+  abd-al-karim-zaidan:
+    name: Abd al-Karim Zaidan
+    native_name: عبد الكريم زيدان
+    nationality: Iraqi
+    role: Scholar of Islamic law
+    movement: Muslim Brotherhood (Iraq)
+    bio: >
+      Iraqi scholar of Islamic law, author of works on the rulings of non-Muslims in the
+      Islamic state and the relationship between faith and destiny.
+    photo_url: ""
+    priority: 3
+
+  jumuah-amin:
+    name: Jumuah Amin
+    native_name: جمعة أمين
+    nationality: Egyptian
+    role: Early Muslim Brotherhood chronicler
+    movement: Muslim Brotherhood (Egypt)
+    bio: >
+      Egyptian Islamic activist and early chronicler of the Muslim Brotherhood. Author of
+      "Papers from the History of the Muslim Brothers" (3 volumes) and "Understanding the
+      Twenty Principles" of Hassan al-Banna.
+    photo_url: ""
+    priority: 3
