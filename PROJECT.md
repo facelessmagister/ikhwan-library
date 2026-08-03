@@ -91,3 +91,39 @@ Discovery → Acquisition (Archive.org / local file) → OCR (if needed)
 ## Status
 
 See `content/books.yaml` for per-book status tracking (discovered / acquired / ocr / translated / ingested / published).
+
+## Acquisition Roadmap (2026-08-03)
+
+All 17 pending books have downloadable soft copies on Archive.org. No lending-library blocks. Processing order: Tier A → Tier B → Tier C.
+
+### Tier A — Has `_text.pdf` (extractable text, no OCR needed)
+Process these **one by one**:
+
+| # | Book | Author | Archive ID |
+|---|------|--------|-----------|
+| 1 | Our Spiritual Education | Said Hawwa | BBib-Alex-17457 |
+| 2 | Secret of Arab-Muslim Backwardness | Muhammad al-Ghazali | kutub_004 |
+| 3 | Islam Slandered | Muhammad al-Ghazali | kutub_017 |
+| 4 | Are We Muslims? | Muhammad Qutb | BBib-Alex-13195 |
+| 5 | Memoirs of the Call | Hassan al-Banna | AAlexandrina-281392 |
+| 6 | Collected Messages | Hassan al-Banna | AAlexandrina-194583 |
+| 7 | Democracy & Human Rights in Islam | Rashid Ghannouchi | ghanooshi |
+| 8 | Public Freedoms in the Islamic State | Rashid Ghannouchi | elshandawily7911 |
+
+### Tier B — Has `Text PDF` (selectable text layer)
+
+| # | Book | Author | Archive ID |
+|---|------|--------|-----------|
+| 9 | Nature of Despotism | Kawakibi | Istibdad_201906 |
+| 10 | How to Call to Islam | Fathi Yakan | 20210502_20210502_0448 |
+
+### Tier C — Image Container PDF only (needs Arabic OCR)
+
+| # | Book | Author | Archive ID |
+|---|------|--------|-----------|
+| 11 | God's Soldiers: Planning | Said Hawwa | AAskZad-1142814 |
+| 12 | God's Soldiers: Organization | Said Hawwa | AAskZad-1142891 |
+| 13 | Making of Life | Muhammad al-Rashid | AAskZad-1130531 |
+
+### Currently in progress
+- **How to Call to Islam** (Fathi Yakan) — downloading, extracting text, translating
