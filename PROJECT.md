@@ -125,5 +125,7 @@ Process these **one by one**:
 | 12 | God's Soldiers: Organization | Said Hawwa | AAskZad-1142891 |
 | 13 | Making of Life | Muhammad al-Rashid | AAskZad-1130531 |
 
+### - **How to Call to Islam** (Fathi Yakan) — PAUSED: source was misattributed blog post, not the actual 1972 book. Switched to Tier A #1.
+
 ### Currently in progress
-- **How to Call to Islam** (Fathi Yakan) — downloading, extracting text, translating
+- **Our Spiritual Education** (Said Hawwa) — Tier A #1, downloading _text.pdf from Archive.org
