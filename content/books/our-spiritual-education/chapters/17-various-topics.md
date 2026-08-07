@@ -1,4 +1,4 @@
-# Chapter 17: Various Topics (Part 1)
+# Chapter 17: Various Topics
 
 Chapter 17 treats a number of miscellaneous subjects. Although the subjects of this chapter are varied, they share the fact that they must be touched upon in a treatise introducing the science of Sufism and guiding a person to take his share of this knowledge and spiritual journeying.
 
@@ -171,7 +171,7 @@ Worship is remembrance, or a meaning realized by remembrance. From this we under
 The Messenger of Allah is the master of the knowers and the arrived ones, although his journey and arrival differ from the journey and arrival of wayfarers; still, the wayfarers have a share of his journey and arrival. Since part of the journey is acquiring the Names of Allah, and since the stages of the journey are completed by passing from one *fanāʾ* to another, remembrance is the means of all that. Therefore the wisdom of prayer is remembrance:
 
 > And establish prayer for My remembrance. [Qur'an, Ṭā Hā 20:14]
-## Various Topics (Part 2)
+## Various Topics (continued)
 
 ### Prayer and Remembrance
 
