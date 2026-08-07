@@ -160,27 +160,30 @@ books:
     title: Our Spiritual Education
     arabic_title: تربيتنا الروحية
     author: said-hawwa
-    archive_id: "BBib-Alex-17457"
-    archive_url: "https://archive.org/details/BBib-Alex-17457"
+    archive_id: "007_20200203"
+    archive_url: "https://archive.org/details/007_20200203"
     source_language: Arabic
     target_language: English
-    status: discovered
+    status: translated
     formats_available:
       - Image Container PDF
       - Additional Text PDF
-    preferred_format: Additional Text PDF
-    pdf_size: 9704179
-    text_pdf_size: 13416183
+      - EPUB
+      - DjVuTXT
+    preferred_format: EPUB
+    pdf_size: 8294731
     domain: tazkiyah
     tags:
       - tazkiyah
       - spiritual-education
       - self-development
-    estimated_chapters: null
-    translated: false
-    ingested: false
+      - tasawwuf
+      - suluk
+    estimated_chapters: 18
+    translated: true
+    ingested: true
     notes: >
-      Has _text.pdf variant with extracted text layer. NO English translation.
+      Translated from EPUB edition (007_20200203, 6th edition 1999). 270 pages, 18 chapters (17 أبواب + introduction). ~96K Arabic words → ~143K English words. EPUB OCR quality: 97% pages good, 3% low accuracy (title/colophon pages).
     priority: 1
 
   islam:
